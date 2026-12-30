@@ -6,7 +6,7 @@ import { Link } from "react-router";
 const navLinks = [
   { name: "Home", href: "/" },
   { name: "Menu", href: "/menu" },
-  { name: "Workshops", href: "/workshops" },
+  { name: "Reservation", href: "/reservations" },
   { name: "Reviews", href: "/reviews" },
 ];
 
@@ -20,18 +20,18 @@ export default function Navbar() {
   };
 
   return (
-    <nav className="relative z-50 w-full bg-[#F8F7ED] px-4 sm:px-8 lg:px-16">
+    <nav className="relative z-50 w-full bg-[#2B1D14] px-4 sm:px-8 lg:px-16">
       <div className="mx-auto flex h-[82px] max-w-[1440px] items-center justify-between">
         {/* Logo */}
         <Link
           to="/"
           onClick={() => handleNavigation("Home")}
-          className="shrink-0"
+          className="shrink-0 max-w-50"
         >
           <img
-            src="/serialChillerLogo.jpg"
+            src="/logoCafe.png"
             alt="Cafe logo"
-            className="h-[60px] w-[60px] rounded-full object-contain"
+            className="w-full h-full object-contain"
           />
         </Link>
 
@@ -44,8 +44,8 @@ export default function Navbar() {
               onClick={() => handleNavigation(link.name)}
               className={`relative py-2 text-sm transition-colors duration-200 ${
                 activeLink === link.name
-                  ? "font-semibold text-[#222222]"
-                  : "font-normal text-[#666666] hover:text-[#222222]"
+                  ? "font-semibold text-[#eeeeee]"
+                  : "font-normal text-[#bfbebe] hover:text-[#eeeeee]"
               }`}
             >
               {link.name}
@@ -72,7 +72,7 @@ export default function Navbar() {
           aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={menuOpen}
           aria-controls="mobile-navigation"
-          className="flex h-11 w-11 items-center justify-center rounded-full text-[#222222] transition-colors hover:bg-black/5 md:hidden"
+          className="flex h-11 w-11 items-center justify-center rounded-full text-[#e4e4e4] transition-colors hover:bg-[#bbbbbb] md:hidden"
         >
           <span className="sr-only">
             {menuOpen ? "Close menu" : "Open menu"}

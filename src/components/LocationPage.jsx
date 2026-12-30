@@ -74,9 +74,7 @@ export default function LocationPage() {
         </div>
       </section>
 
-      <p className="mt-10 text-center text-base text-stone-500 italic">
-        Here Your Customers can find your location and contact information, making it easy for them to visit the cafe and get in touch with you.
-      </p>
+      
     </main>
   );
 }

@@ -209,9 +209,6 @@ export default function ReservationsPage() {
             Request a table via WhatsApp ↗
           </button>
 
-          <p className="mt-4 text-center text-base italic leading-5 text-stone-500">
-            Your customers can easily reserve a table without calling or messaging. They just fill out a simple booking form, and the details are sent directly to you. We can also customize the form to collect the information you need.
-          </p>
         </form>
       </section>
     </main>

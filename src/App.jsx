@@ -9,7 +9,7 @@ import MenuPage from "./components/MenuPage";
 import ReservationsPage from "./components/ReservationsPage";
 import LocationPage from "./components/LocationPage";
 import Footer from "./components/footer";
-import AboutUsPage from "./components/AboutUsPage";
+
 
 const App = () => {
   return (
@@ -22,7 +22,7 @@ const App = () => {
         <Route path="/menu" element={<MenuPage />} />
         <Route path="/reservations" element={<ReservationsPage />} />
         <Route path="/location" element={<LocationPage />} />
-        <Route path="/about" element={<AboutUsPage />} />
+        
       </Routes>
 
       <Footer />

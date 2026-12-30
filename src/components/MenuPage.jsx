@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { dishes } from "../menu";
-import MenuCard from "./menuCard.jsx";
+import MenuCard from "./MenuCard.jsx";
 
 export const categories = ["All", ...new Set(dishes.map((d) => d.category))];
 

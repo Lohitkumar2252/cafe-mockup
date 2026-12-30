@@ -1,6 +1,6 @@
 import { Link } from "react-router";
 import { dishes, testimonials } from "../menu";
-import MenuCard from "./menuCard.jsx";
+import MenuCard from "./MenuCard.jsx";
 import ReviewCard from "./ReviewCard.jsx";
 
 const foodImages = {
